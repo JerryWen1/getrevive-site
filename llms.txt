@@ -1,0 +1,81 @@
+# Revive VPN
+
+> Revive VPN — быстрый VPN для Wi-Fi и мобильного интернета: отдельные LTE-серверы, 7 стран, авто-смена протоколов, от 0 ₽ в месяц.
+
+## Key facts
+- Product: Revive VPN — VPN service for users in Russia.
+- Server locations: Финляндия, Германия, Нидерланды, Польша, Швейцария, Турция, США.
+- Regular fast servers for home Wi-Fi and wired internet, plus separate LTE servers for mobile internet that also work when mobile internet is restricted to a whitelist ("белые списки").
+- Automatic protocol switching between VLESS, Trojan, Hysteria2 over TCP, XHTTP, gRPC, WebSocket transports.
+- Plans: Solo — 50 RUB/month, Безлимит, 1 устройство; Ultra — 99 RUB/month, Безлимит, 5 устройств.
+- Free trial: 10 days.
+- Referral program: +10 days for every invited friend and 15% of every payment they make (https://getrevive.cc/referral/).
+- Sign-up and support: Telegram bot @myrevivebot (https://t.me/myrevivebot); web dashboard https://myrevive.online.
+- News channel: @revivevpn (https://t.me/revivevpn).
+- Related products: Revive Proxy (free MTProto proxy for Telegram), Revive Routers (OpenWrt routers with split tunneling).
+
+## Pages
+- [Тарифы](https://getrevive.cc/pricing/): plans and prices
+- [Revive Proxy](https://getrevive.cc/proxy/): free Telegram proxy
+- [Revive Routers](https://getrevive.cc/routers/): routers with VPN and split tunneling
+- [FAQ](https://getrevive.cc/faq/): frequently asked questions
+- [О Revive VPN](https://getrevive.cc/about/): about the service
+
+## Setup guides
+- [Как настроить Revive VPN на iPhone и iPad](https://getrevive.cc/setup/iphone/): Пошаговая настройка Revive VPN на iPhone и iPad через приложение Happ — от получения подписки до первого подключения.
+- [Как настроить Revive VPN на Android](https://getrevive.cc/setup/android/): Пошаговая настройка Revive VPN на Android-смартфоне через приложение Happ — подписка, установка и подключение за 2 минуты.
+- [Как настроить Revive VPN на Windows](https://getrevive.cc/setup/windows/): Настройка Revive VPN на компьютере с Windows 10 и 11 через приложение Happ — пошаговая инструкция.
+- [Как настроить Revive VPN на Mac](https://getrevive.cc/setup/macos/): Настройка Revive VPN на MacBook и iMac через приложение Happ из App Store — пошаговая инструкция.
+- [Как настроить Revive VPN на Android TV](https://getrevive.cc/setup/android-tv/): Как подключить Revive VPN на телевизоре с Android TV или Google TV, чтобы YouTube работал без задержек.
+
+## Routers and troubleshooting
+- [Не работает ChatGPT в России — «unsupported country»](https://getrevive.cc/fix/chatgpt-ne-rabotaet/): Нейросети не работают с российских IP-адресов. VPN даёт адрес в Европе или США — и ошибка пропадает.
+- [Не работает Discord — как подключиться](https://getrevive.cc/fix/discord-ne-rabotaet/): Discord заблокирован в России. Включите VPN — и чаты, голосовые каналы и стримы снова работают.
+- [Telegram не грузит сообщения и медиа — что делать](https://getrevive.cc/fix/telegram-ne-gruzit/): Подключите бесплатный прокси одной кнопкой — Telegram откроется сам и снова заработает.
+- [Не работает YouTube на телевизоре — как вернуть](https://getrevive.cc/fix/youtube-na-televizore/): На Android TV ставим VPN-приложение. На Samsung и LG — VPN на роутере, потому что приложения VPN для них нет.
+- [Не работает или тормозит YouTube — что делать](https://getrevive.cc/fix/youtube-ne-rabotaet/): Видео тормозит из-за замедления на стороне провайдера. VPN пускает трафик в обход — и видео снова идёт в HD.
+- [Не работают звонки в WhatsApp и Telegram — что делать](https://getrevive.cc/fix/zvonki-whatsapp-telegram/): Голосовые звонки в мессенджерах ограничены у российских операторов. Через VPN звонки снова соединяются.
+- [Что такое OpenWrt и зачем он нужен для VPN](https://getrevive.cc/openwrt/chto-takoe-openwrt/): Открытая прошивка для роутера. С ней VPN работает сразу на всех устройствах дома — и только для нужных сайтов.
+- [Какой роутер выбрать для VPN и OpenWrt](https://getrevive.cc/openwrt/kakoy-router-vybrat/): Нужна поддержка OpenWrt 24.10, флеш-память больше 16 МБ и хотя бы 256 МБ оперативной памяти.
+- [Keenetic или OpenWrt — что выбрать для VPN дома](https://getrevive.cc/openwrt/keenetic-ili-openwrt/): Keenetic проще из коробки, OpenWrt гибче и дешевле. Для выборочной маршрутизации по спискам сайтов удобнее OpenWrt.
+- [Podkop на OpenWrt — выборочная маршрутизация через Revive VPN](https://getrevive.cc/openwrt/podkop-vyborochnaya-marshrutizatsiya/): Podkop пускает через VPN только нужные сайты, а остальные — напрямую. Ставится одной командой.
+
+## Free tools
+- [My IP](https://getrevive.cc/tools/my-ip/): shows IP, country and provider
+- [WebRTC leak test](https://getrevive.cc/tools/webrtc-leak/)
+- [Service availability check](https://getrevive.cc/tools/dostupnost/): YouTube, Telegram, Discord, ChatGPT from the visitor's network
+- [Password generator](https://getrevive.cc/tools/generator-paroley/)
+
+## FAQ
+### Что такое Revive VPN?
+Revive VPN — VPN-сервис с серверами в 7 странах: Финляндии, Германии, Нидерландах, Польше, Швейцарии, Турции и США. Подключение выдаётся через Telegram-бот @myrevivebot или веб-кабинет и работает на iPhone, Android, Windows, macOS, Android TV и роутерах.
+
+### Работает ли Revive VPN при белых списках на мобильном интернете?
+Да. Для этого есть отдельные LTE-серверы, рассчитанные на работу при ограничениях мобильного интернета. Если обычный сервер перестал подключаться, выберите в приложении сервер с пометкой LTE. Стабильность зависит от оператора и региона, поэтому проверьте подключение в пробный период.
+
+### Сколько стоит и есть ли пробный период?
+Тариф Solo — 50 ₽ в месяц (1 устройство), тариф Ultra — 99 ₽ в месяц (до 5 устройств). В обоих тарифах трафик безлимитный. Новым пользователям доступен пробный период на 10 дней: его можно активировать в боте.
+
+### Работает ли Revive VPN на домашнем Wi-Fi?
+Да. Для Wi-Fi и домашнего интернета есть быстрые обычные серверы, для мобильного интернета — отдельные LTE-серверы. В приложении они в одном списке.
+
+### Что значит «авто-смена протоколов»?
+В подписке есть подключения на разных протоколах (VLESS, Trojan, Hysteria2) и транспортах (TCP, XHTTP, gRPC, WebSocket). Если одно из них в вашей сети не проходит, приложение переключается на другое само.
+
+### Что делать, если Telegram не открывается?
+Войдите в веб-кабинет myrevive.online — там можно управлять подпиской без Telegram. Если нужно вернуть сам Telegram, подключите бесплатный Revive Proxy.
+
+### Какое приложение нужно установить?
+Мы рекомендуем Happ: он бесплатный, есть для iPhone, Android, Windows, macOS и Android TV и добавляет подписку одной кнопкой. Подробные инструкции — в разделе «Установка».
+
+### Работают ли ChatGPT, Claude и другие нейросети?
+Да. Через серверы в Европе и США нейросети открываются как обычно, без ошибок региона.
+
+### Чем Revive Proxy отличается от Revive VPN?
+Revive Proxy — бесплатный прокси только для Telegram: он встраивается прямо в приложение и ускоряет загрузку сообщений и медиа. Revive VPN защищает весь трафик устройства и открывает любые сайты и приложения.
+
+### Можно ли подключить VPN на роутер, чтобы работал весь дом?
+Да. Revive Routers — роутеры с прошивкой OpenWrt и выборочной маршрутизацией: через VPN идут только нужные сервисы, а банки и госуслуги работают напрямую. Подходит для телевизоров и консолей, на которые нельзя поставить приложение.
+
+### Можно ли пользоваться Revive VPN бесплатно?
+Да. Возьмите свою реферальную ссылку в боте и делитесь ей: за каждого друга, который подключится, вы получаете +10 дней доступа, а с каждой его оплаты — 15% на баланс. Приглашайте друзей регулярно — и платить не придётся вовсе.
