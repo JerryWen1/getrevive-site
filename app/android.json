@@ -1,0 +1,34 @@
+{
+  "code": 1,
+  "name": "0.1.0",
+  "notesRu": "Первая версия",
+  "notesEn": "First version",
+  "minSdk": 26,
+  "percent": 100,
+  "files": {
+    "arm64-v8a": {
+      "urls": [
+        "https://github.com/JerryWen1/revive-vpn/releases/download/v0.1.0/Revive-0.1.0-arm64-v8a.apk",
+        "https://getrevive.cc/app/Revive-0.1.0-arm64-v8a.apk"
+      ],
+      "size": 38915086,
+      "sha256": "ef153b85f76794397f60a6ed4762723ab3f751e11a0d842532d5bbe64599e5e6"
+    },
+    "armeabi-v7a": {
+      "urls": [
+        "https://github.com/JerryWen1/revive-vpn/releases/download/v0.1.0/Revive-0.1.0-armeabi-v7a.apk",
+        "https://getrevive.cc/app/Revive-0.1.0-armeabi-v7a.apk"
+      ],
+      "size": 38233634,
+      "sha256": "8735d9fb1cee1876c5f2e580676cae715643cebc58c7fd5e055ea82661c5df98"
+    },
+    "any": {
+      "urls": [
+        "https://github.com/JerryWen1/revive-vpn/releases/download/v0.1.0/Revive.apk",
+        "https://getrevive.cc/app/Revive.apk"
+      ],
+      "size": 72754600,
+      "sha256": "b6e78b98cc18646c86182a561ee383f950b4cb96a9d34c1884bf84b0d7c43788"
+    }
+  }
+}
